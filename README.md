@@ -1,9 +1,9 @@
 # ATLAS
 
-Official Windows installers, documentation links, and update feed for **ATLAS** (current release: **v0.14.2**).
+Official Windows installers, documentation links, and update feed for **ATLAS** (current release: **v0.15.0**).
 
 - **Website:** https://atlasapp.net.co/
-- **Latest download (Windows 10/11 x64):** [ATLAS 0.14.2](https://github.com/springycape20/atlas-desktop/releases/latest)
+- **Latest download (Windows 10/11 x64):** [ATLAS 0.15.0](https://github.com/springycape20/atlas-desktop/releases/latest)
 - **Privacy & data handling:** [docs/PRIVACY.md](docs/PRIVACY.md)
 - **Licensing scope:** [LICENSING.md](LICENSING.md)
 
@@ -20,26 +20,27 @@ ATLAS is a local Windows desktop workspace for **Codex**, **Claude Code**, optio
 - **Colab & 3-LLM Trio Mode (Pro):** Let models build, check, and review each other's work in isolated Git worktrees with task-aware automatic role assignment, optional per-stage model/effort routing, automated checks before review, dispute rulings, and 2- or 3-lane Workflow Graphs.
 - **Project Context, Onboarding & Privacy Controls:** Live 4-step Activity onboarding checklist, optional read-only Markdown / Obsidian vault references, per-chat context toggles, fresh preview receipts before sending, project editor, interactive PowerShell terminals, Git panel, and sandboxed local previews.
 - **My Work & Shared Teamwork (Pro):** Project boards, reusable Board Templates (**Release Checklist**, **Bug & Incident Triage**, **Feature Sprint**), owner board archive/restore/permanent delete, permanent deleted-task purge, protected drafts, account-bound invitations, and 5-second zero-ciphertext revision-ping sync.
+- **Companion (new in 0.15.0):** A Companion page and quick-ask overlay (optional global hotkey) with chat threads, local memories, reminders, scheduled routines with safety and approval rules, and optional screen sharing and voice. Companion runs through your installed provider CLIs, a local model, opt-in Gemini, or the OpenAI Responses API with your own OpenAI API key (kept in Windows secure storage); see [docs/PRIVACY.md](docs/PRIVACY.md).
 - **Optional Local Voice:** Local Whisper speech recognition and Windows speech (spoken replies, wake-word, and follow-up listening all start off on new installations).
 
 ## Accounts, Pricing & Licensing
 
 - **ATLAS Account:** Signing in to a free ATLAS account is required to open the desktop workspace.
-- **Free Core:** Assistant chat, intelligent task-aware auto-routing, 2-way Split-Screen Compare, Second Opinion, intent routing rules, `/` slash commands & editor, Connections Hub (importer, per-tool approvals, Call Inspector), local model auto-detect, PR/Branch review, Scheduled checks, project tools, terminals, Git/diff review, local voice, and read-only Markdown vault context are included free.
+- **Free Core:** Assistant chat, Companion, intelligent task-aware auto-routing, 2-way Split-Screen Compare, Second Opinion, intent routing rules, `/` slash commands & editor, Connections Hub (importer, per-tool approvals, Call Inspector), local model auto-detect, PR/Branch review, Scheduled checks, project tools, terminals, Git/diff review, local voice, and read-only Markdown vault context are included free.
 - **ATLAS Pro (Optional):** **A$10/month** or **A$90/year** (25% annual savings) via Stripe hosted checkout unlocks **Colab** (including 3-LLM Trio Compare & Trio Colab), **Parallel runs**, **Workflow benchmarks**, **My Work**, and **Teamwork / Shared Teamwork**. Cancel anytime via **Account → Manage subscription**.
 - **Bring Your Own AI Accounts:** ATLAS does not resell or mark up AI tokens; Codex, Claude Code, and Gemini usage remain under your own provider accounts and terms.
 - **Source & Licence:** Ongoing development is maintained in a private repository. Previously distributed MIT-covered software retains its MIT permissions; see [LICENSING.md](LICENSING.md) and the third-party notices bundled with every installer.
 
 ## Install & Setup
 
-1. Download **ATLAS-Setup-0.14.2.exe** from [Releases](https://github.com/springycape20/atlas-desktop/releases/latest) (Windows 10/11 x64).
+1. Download **ATLAS-Setup-0.15.0.exe** from [Releases](https://github.com/springycape20/atlas-desktop/releases/latest) (Windows 10/11 x64).
 2. Run the installer — it installs per-user without admin elevation and lets you **choose any installation folder** (defaulting to `%LOCALAPPDATA%\Programs\atlas-local-desktop`).
    - *Unsigned installer note:* Windows installers are currently unsigned. If Windows SmartScreen warns you, choose **More info → Run anyway** (only run installers downloaded from this repository's Releases page).
 3. Sign in or create an ATLAS account, then click **Install and sign in** under **Settings → Provider accounts** for **Codex**, **Claude Code**, and/or optional **Gemini** (`agy`) CLIs (or connect a local loopback model server).
 
 ### Updating
 
-Open **Settings → App updates** to check, download, and install new releases. Both stable (`latest.yml`) and beta (`beta.yml`) channels receive `v0.14.2`.
+Open **Settings → App updates** to check, download, and install new releases. Both stable (`latest.yml`) and beta (`beta.yml`) channels receive `v0.15.0`.
 
 ## Support, Privacy & Security
 
