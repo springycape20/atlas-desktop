@@ -1,11 +1,15 @@
 # ATLAS
 
-Official Windows installers, documentation links, and update feed for **ATLAS** (current release: **v0.17.0**).
+Official Windows installers, documentation links, and update feed for **ATLAS** (current release: **v0.17.1**).
 
 - **Website:** https://atlasapp.net.co/
-- **Latest download (Windows 10/11 x64):** [ATLAS 0.17.0](https://github.com/springycape20/atlas-desktop/releases/latest)
+- **Latest download (Windows 10/11 x64):** [ATLAS 0.17.1](https://github.com/springycape20/atlas-desktop/releases/latest)
 - **Privacy & data handling:** [docs/PRIVACY.md](docs/PRIVACY.md)
 - **Licensing scope:** [LICENSING.md](LICENSING.md)
+
+## Changes in 0.17.1
+
+- **Settings returns you to your page:** opening Settings from the menu while on Companion or Teamwork, then closing it, took you to Chat. You now stay on the page you were on.
 
 ## Changes in 0.17.0
 
@@ -51,14 +55,14 @@ ATLAS is a local Windows desktop workspace for **Codex**, **Claude Code**, optio
 
 ## Install & Setup
 
-1. Download **ATLAS-Setup-0.17.0.exe** from [Releases](https://github.com/springycape20/atlas-desktop/releases/latest) (Windows 10/11 x64).
+1. Download **ATLAS-Setup-0.17.1.exe** from [Releases](https://github.com/springycape20/atlas-desktop/releases/latest) (Windows 10/11 x64).
 2. Run the installer — it installs per-user without admin elevation and lets you **choose any installation folder** (defaulting to `%LOCALAPPDATA%\Programs\atlas-local-desktop`).
    - *Unsigned installer note:* Windows installers are currently unsigned. If Windows SmartScreen warns you, choose **More info → Run anyway** (only run installers downloaded from this repository's Releases page).
 3. Sign in or create an ATLAS account, then click **Install and sign in** under **Settings → Provider accounts** for **Codex**, **Claude Code**, and/or optional **Gemini** (`agy`) CLIs (or connect a local loopback model server).
 
 ### Updating
 
-Open **Settings → App updates** to check, download, and install new releases. Both stable (`latest.yml`) and beta (`beta.yml`) channels receive `v0.17.0`.
+Open **Settings → App updates** to check, download, and install new releases. Both stable (`latest.yml`) and beta (`beta.yml`) channels receive `v0.17.1`.
 
 ## Support, Privacy & Security
 
