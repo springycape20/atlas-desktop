@@ -1,15 +1,27 @@
 # ATLAS
 
-Official Windows installers, documentation links, and update feed for **ATLAS** (current release: **v0.16.2**).
+Official Windows installers, documentation links, and update feed for **ATLAS** (current release: **v0.17.0**).
 
 - **Website:** https://atlasapp.net.co/
-- **Latest download (Windows 10/11 x64):** [ATLAS 0.16.2](https://github.com/springycape20/atlas-desktop/releases/latest)
+- **Latest download (Windows 10/11 x64):** [ATLAS 0.17.0](https://github.com/springycape20/atlas-desktop/releases/latest)
 - **Privacy & data handling:** [docs/PRIVACY.md](docs/PRIVACY.md)
 - **Licensing scope:** [LICENSING.md](LICENSING.md)
 
-## Changes in 0.16.2
+## Changes in 0.17.0
 
-ATLAS checks for newer installed Codex, Claude Code and Antigravity CLIs when you refresh available models. Companion conversations stay out of the Assistant list. Recognized older duplicates remain available in Archived and search.
+- **PC control:** Ask for something on your PC and ATLAS does it on screen, step by step, with its own amber cursor. Your pointer stays where you left it and you can keep working. A small control bar shows each step, with Pause, Stop and a box for new instructions.
+- **Permission modes:** Auto, Manual, Accept edits, Plan and Bypass permissions, beside the message box. Bypass still refuses commands and file changes it can see reach outside your project folder or into Windows. It checks the text of a command and is not a sandbox.
+- **PC tasks:** Teach ATLAS a task once and ask for it by name, or put it in a routine. See what ATLAS did with before and after pictures, and undo file changes in the project folder.
+- **Hyperion (Pro):** Missions, security checks, hackathon tools, evidence, controls and usage. Colab now lives here: use the switch at the top of the menu to move between Themis, your chats, and Hyperion.
+- **Companion:** Share your screen with sound, ask “what’s this?”, or say “do that for me”. The chat fills the page, and Recent activity is a pop-out.
+- **Voice:** Voice input works again; it failed to start in 0.16. You can also keep a conversation going hands-free and talk over ATLAS to interrupt it.
+- **Morning briefing:** A routine that tells you about your next events, unread email, reminders and the news. Calendar and mailbox are optional and read-only.
+- **Optional Gemini features:** Let Gemini control your PC, or go live while it watches a shared window. Both are off until you add your own key. **With a free key, Google may use your screen and voice to train its AI, and people may look at them.**
+- **Easier to start and use:** Setup asks what you want to do first, a Simple layout shortens the menu, and ATLAS says so when an AI account needs signing in again.
+- **Clearer errors:** A lost connection, a busy AI service, an expired sign-in or a chat that is too long is explained in plain words.
+- **Lower memory use** at startup, readable light theme throughout, and chats that stay at the latest message.
+- **Security updates:** Electron 45.8.2 with a newer Chromium, and updated `ws`, `hono` and MCP SDK.
+- **Early features:** the Gemini options have not been tried with Google’s real service, the briefing has not been tried with a real mailbox, and hands-free conversation has not been tried with a real microphone and speakers. Control of a PC has been tested with Codex and Claude, and partly with Gemini’s own app.
 
 ## What is ATLAS?
 
@@ -33,20 +45,20 @@ ATLAS is a local Windows desktop workspace for **Codex**, **Claude Code**, optio
 
 - **ATLAS Account:** Signing in to a free ATLAS account is required to open the desktop workspace.
 - **Free Core:** Assistant chat, Companion, intelligent task-aware auto-routing, 2-way Split-Screen Compare, Second Opinion, intent routing rules, `/` slash commands & editor, Connections Hub (importer, per-tool approvals, Call Inspector), local and custom model connections with your own API key, local model auto-detect, PR/Branch review, Scheduled checks, project tools, terminals, Git/diff review, local voice, and read-only Markdown vault context are included free.
-- **ATLAS Pro (Optional):** **A$10/month** or **A$90/year** (25% annual savings) via Stripe hosted checkout unlocks **Colab** (including 3-LLM Trio Compare & Trio Colab), **Parallel runs**, **Workflow benchmarks**, **My Work**, and **Teamwork / Shared Teamwork**. Cancel anytime via **Account → Manage subscription**.
+- **ATLAS Pro (Optional):** **A$10/month** or **A$90/year** (25% annual savings) via Stripe hosted checkout unlocks **Hyperion** (missions, security checks and hackathon tools), **Colab** (including 3-LLM Trio Compare & Trio Colab), **Parallel runs**, **Workflow benchmarks**, **My Work**, and **Teamwork / Shared Teamwork**. Cancel anytime via **Account → Manage subscription**.
 - **Bring Your Own AI Accounts:** ATLAS does not resell or mark up AI tokens; Codex, Claude Code, and Gemini usage remain under your own provider accounts and terms.
 - **Source & Licence:** Ongoing development is maintained in a private repository. Previously distributed MIT-covered software retains its MIT permissions; see [LICENSING.md](LICENSING.md) and the third-party notices bundled with every installer.
 
 ## Install & Setup
 
-1. Download **ATLAS-Setup-0.16.2.exe** from [Releases](https://github.com/springycape20/atlas-desktop/releases/latest) (Windows 10/11 x64).
+1. Download **ATLAS-Setup-0.17.0.exe** from [Releases](https://github.com/springycape20/atlas-desktop/releases/latest) (Windows 10/11 x64).
 2. Run the installer — it installs per-user without admin elevation and lets you **choose any installation folder** (defaulting to `%LOCALAPPDATA%\Programs\atlas-local-desktop`).
    - *Unsigned installer note:* Windows installers are currently unsigned. If Windows SmartScreen warns you, choose **More info → Run anyway** (only run installers downloaded from this repository's Releases page).
 3. Sign in or create an ATLAS account, then click **Install and sign in** under **Settings → Provider accounts** for **Codex**, **Claude Code**, and/or optional **Gemini** (`agy`) CLIs (or connect a local loopback model server).
 
 ### Updating
 
-Open **Settings → App updates** to check, download, and install new releases. Both stable (`latest.yml`) and beta (`beta.yml`) channels receive `v0.16.2`.
+Open **Settings → App updates** to check, download, and install new releases. Both stable (`latest.yml`) and beta (`beta.yml`) channels receive `v0.17.0`.
 
 ## Support, Privacy & Security
 
